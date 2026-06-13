@@ -49,18 +49,14 @@ export default function Footer() {
                   <li key={l}>
                     {l === 'privacy' ? (
                       <a
-                        href="/privacy-policy.html"
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        href="/privacy-policy"
                         className="text-sm text-gray-500 hover:text-gray-300 transition-colors"
                       >
                         {t(`footer.${l}`)}
                       </a>
                     ) : l === 'terms' ? (
                       <a
-                        href="/terms-of-service.html"
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        href="/terms-of-service"
                         className="text-sm text-gray-500 hover:text-gray-300 transition-colors"
                       >
                         {t(`footer.${l}`)}

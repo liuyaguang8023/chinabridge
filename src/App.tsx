@@ -1,3 +1,4 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import { LanguageProvider } from '@/i18n/LanguageContext'
 import Nav from '@/sections/Nav'
 import Hero from '@/sections/Hero'
@@ -9,25 +10,39 @@ import Testimonials from '@/sections/Testimonials'
 import FAQ from '@/sections/FAQ'
 import CTA from '@/sections/CTA'
 import Footer from '@/sections/Footer'
+import PrivacyPolicy from '@/pages/PrivacyPolicy'
+import TermsOfService from '@/pages/TermsOfService'
 import './App.css'
+
+function HomePage() {
+  return (
+    <>
+      <Nav />
+      <main>
+        <Hero />
+        <Services />
+        <Pricing />
+        <HowItWorks />
+        <About />
+        <Testimonials />
+        <FAQ />
+        <CTA />
+      </main>
+      <Footer />
+    </>
+  )
+}
 
 function App() {
   return (
     <LanguageProvider>
-      <div className="min-h-screen bg-white text-gray-900 antialiased">
-        <Nav />
-        <main>
-          <Hero />
-          <Services />
-          <Pricing />
-          <HowItWorks />
-          <About />
-          <Testimonials />
-          <FAQ />
-          <CTA />
-        </main>
-        <Footer />
-      </div>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/terms-of-service" element={<TermsOfService />} />
+        </Routes>
+      </BrowserRouter>
     </LanguageProvider>
   )
 }
