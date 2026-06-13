@@ -47,12 +47,32 @@ export default function Footer() {
               <ul className="space-y-2.5">
                 {links.map((l) => (
                   <li key={l}>
-                    <a
-                      href="#"
-                      className="text-sm text-gray-500 hover:text-gray-300 transition-colors"
-                    >
-                      {t(`services.${l}.title`)}
-                    </a>
+                    {l === 'privacy' ? (
+                      <a
+                        href="/privacy-policy.html"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-sm text-gray-500 hover:text-gray-300 transition-colors"
+                      >
+                        {t(`footer.${l}`)}
+                      </a>
+                    ) : l === 'terms' ? (
+                      <a
+                        href="/terms-of-service.html"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-sm text-gray-500 hover:text-gray-300 transition-colors"
+                      >
+                        {t(`footer.${l}`)}
+                      </a>
+                    ) : (
+                      <a
+                        href="#"
+                        className="text-sm text-gray-500 hover:text-gray-300 transition-colors"
+                      >
+                        {t(`services.${l}.title`)}
+                      </a>
+                    )}
                   </li>
                 ))}
               </ul>

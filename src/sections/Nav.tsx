@@ -5,6 +5,7 @@ import { useLanguage } from '@/i18n/LanguageContext'
 
 const LINKS = [
   { key: 'services', href: '#services' },
+  { key: 'pricing', href: '#pricing' },
   { key: 'howItWorks', href: '#how-it-works' },
   { key: 'about', href: '#about' },
   { key: 'testimonials', href: '#testimonials' },

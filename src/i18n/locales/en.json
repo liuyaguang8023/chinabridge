@@ -97,6 +97,72 @@
     "or": "or reach out on",
     "whatsapp": "WhatsApp / WeChat"
   },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Common",
+    "titleHighlight": "Questions",
+    "q1": {
+      "question": "How does the paid consulting work?",
+      "answer": "It's simple: you tell me about your trip and what you need help with. I'll assess your situation and provide a clear quote. Once confirmed, I'll deliver a personalized plan with all the information you need. Payment is due before delivery."
+    },
+    "q2": {
+      "question": "What's included in the consultation?",
+      "answer": "Everything depends on your needs. It could be a visa strategy document, a custom itinerary, restaurant recommendations, emergency contact numbers, or real-time support during your trip. You only pay for what you need."
+    },
+    "q3": {
+      "question": "How much does it cost?",
+      "answer": "Pricing is transparent and depends on the scope of work. Simple visa guidance starts at $30. Full trip planning packages start at $100. I'll always give you a clear quote before we start — no surprises."
+    },
+    "q4": {
+      "question": "Can you help with last-minute requests?",
+      "answer": "Yes! I keep limited slots for urgent requests. If you're already in China and need immediate help, reach out via WhatsApp or WeChat and I'll do my best to assist."
+    },
+    "q5": {
+      "question": "Do you offer refunds?",
+      "answer": "I stand by my work. If you're not satisfied with the delivered plan, I'll revise it until it meets your needs. If we can't reach a solution, I offer a partial refund depending on the circumstances."
+    },
+    "q6": {
+      "question": "How do I pay?",
+      "answer": "I accept PayPal, Wise, and bank transfers. For clients already in China, I also accept WeChat Pay and Alipay. Payment details will be provided after we confirm the scope of work."
+    }
+  },
+  "pricing": {
+    "badge": "Pricing",
+    "title": "Transparent",
+    "titleHighlight": "Pricing",
+    "description": "No hidden fees. Pay only for what you need.",
+    "startingFrom": "starting from",
+    "popular": "Most Popular",
+    "cta": "Get Started",
+    "visa": {
+      "title": "Visa Guidance",
+      "desc": "Perfect for visa paperwork and document preparation",
+      "price": "$30",
+      "feature1": "Visa type assessment",
+      "feature2": "Complete document checklist",
+      "feature3": "Invitation letter support",
+      "feature4": "Embassy submission guide"
+    },
+    "planning": {
+      "title": "Trip Planning",
+      "desc": "Comprehensive planning for your China adventure",
+      "price": "$100",
+      "feature1": "Custom itinerary design",
+      "feature2": "Hotel & transport booking guide",
+      "feature3": "Restaurant recommendations",
+      "feature4": "24/7 emergency contact"
+    },
+    "premium": {
+      "title": "Premium Support",
+      "desc": "Full-service support with real-time assistance",
+      "price": "$200",
+      "feature1": "Everything in Trip Planning",
+      "feature2": "Real-time WeChat/WhatsApp support",
+      "feature3": "Airport pickup coordination",
+      "feature4": "Local guide recommendations",
+      "feature5": "Post-trip follow-up"
+    }
+  },
   "footer": {
     "description": "Paid consulting for your China trip. Expert advice without the agency markup.",
     "services": "Services",
