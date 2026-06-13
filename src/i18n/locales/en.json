@@ -1,0 +1,112 @@
+{
+  "nav": {
+    "services": "Services",
+    "howItWorks": "How It Works",
+    "about": "About",
+    "testimonials": "Testimonials",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "title": "Navigate China with",
+    "titleHighlight": "Confidence",
+    "subtitle": "Paid one-on-one consulting for your China trip. Visa strategy, smart booking, local food, emergency backup — expert advice without the agency markup.",
+    "primaryCTA": "Book a Consultation",
+    "secondaryCTA": "See Services"
+  },
+  "services": {
+    "badge": "Paid Consulting",
+    "title": "Expert help,",
+    "titleHighlight": "when you need it",
+    "description": "One-on-one paid consulting. No templates, no automated replies — just real advice from someone who knows China inside out.",
+    "visa": {
+      "title": "Visa & Documents",
+      "desc": "Pick the right visa type for your situation. Complete document checklist, invitation letter support, and embassy submission guidance — no guesswork."
+    },
+    "stay": {
+      "title": "Stay & Travel, Done Right",
+      "desc": "Hotel traps, overpriced tickets, fake reviews — I help you book smart. High-speed trains, domestic flights, local stays vetted for real value."
+    },
+    "itinerary": {
+      "title": "Personalized Itinerary",
+      "desc": "Beijing · Shanghai · Xi'an · Chengdu · hidden gems. Custom routes built around your interests — not someone else's checklist."
+    },
+    "food": {
+      "title": "Eat Like a Local",
+      "desc": "Skip the tourist menus. I'll point you to the real deal: street food stalls, family-run restaurants, seasonal specialties only locals know."
+    },
+    "emergency": {
+      "title": "Emergency Backup",
+      "desc": "Payment failures, medical needs, lost documents, booking issues — you have a local contact who can step in when things go sideways."
+    }
+  },
+  "howItWorks": {
+    "badge": "How It Works",
+    "title": "Simple,",
+    "titleHighlight": "transparent process",
+    "description": "No subscriptions. No hidden fees. You pay for the expertise you need.",
+    "step1": {
+      "title": "Book a consultation",
+      "desc": "Tell me where you're going, what you need, and what worries you. I'll assess your situation and quote a fair price."
+    },
+    "step2": {
+      "title": "Get your custom plan",
+      "desc": "I deliver a personalized strategy — visa roadmap, booking recommendations, food picks, and emergency contacts."
+    },
+    "step3": {
+      "title": "Travel with backup",
+      "desc": "Land prepared. I stay reachable throughout your trip for real-time help — payment issues, directions, medical needs."
+    }
+  },
+  "about": {
+    "badge": "About Me",
+    "title": "Why trust me with",
+    "titleHighlight": "your China trip?",
+    "description": "I've spent years navigating the complexities of China — from visa bureaus to hidden night markets. I built this service because I saw too many travelers get overcharged, misled, or stranded by agencies that don't care.",
+    "highlight1": "Born and raised in China",
+    "highlight2": "Fluent in English & Mandarin",
+    "highlight3": "200+ travelers assisted",
+    "highlight4": "Available on WeChat & WhatsApp",
+    "promise": "My promise: You'll never be handed a generic itinerary. Every recommendation is personal, vetted, and comes from someone who actually lives here."
+  },
+  "testimonials": {
+    "badge": "Testimonials",
+    "title": "What clients",
+    "titleHighlight": "are saying",
+    "description": "Real feedback from travelers who used my consulting services.",
+    "review1": {
+      "text": "The visa guidance alone saved me weeks of confusion. Yaguang knew exactly which documents I needed and why. Highly recommend.",
+      "author": "Sarah M.",
+      "location": "London, UK"
+    },
+    "review2": {
+      "text": "The food recommendations were incredible. I ate at places I never would have found on my own. Best meals of my entire trip.",
+      "author": "James R.",
+      "location": "Sydney, Australia"
+    },
+    "review3": {
+      "text": "When my hotel booking fell through, Yaguang had me rebooked within an hour. Having local backup made all the difference.",
+      "author": "Priya K.",
+      "location": "Mumbai, India"
+    }
+  },
+  "cta": {
+    "title": "Book a",
+    "titleHighlight": "consultation",
+    "description": "Tell me about your trip and what you need. I'll get back to you with a plan and pricing within 24 hours.",
+    "button": "Email Me",
+    "or": "or reach out on",
+    "whatsapp": "WhatsApp / WeChat"
+  },
+  "footer": {
+    "description": "Paid consulting for your China trip. Expert advice without the agency markup.",
+    "services": "Services",
+    "company": "Company",
+    "legal": "Legal",
+    "about": "About",
+    "testimonials": "Testimonials",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "ChinaBridge. All rights reserved."
+  }
+}

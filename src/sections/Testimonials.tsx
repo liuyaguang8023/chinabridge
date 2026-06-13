@@ -1,41 +1,17 @@
 import { useScrollReveal } from '@/hooks/useScrollReveal'
 import { Star } from 'lucide-react'
+import { useLanguage } from '@/i18n/LanguageContext'
 
-const TESTIMONIALS = [
-  {
-    quote:
-      'Leo made our first trip to China absolutely seamless. From the moment we landed in Beijing, everything was arranged — SIM cards, hotel, even a local guide for the Great Wall. We would have been lost without him.',
-    name: 'Sarah & James Mitchell',
-    role: 'Travelers from Australia',
-    rating: 5,
-  },
-  {
-    quote:
-      'I was nervous about a business trip to Shenzhen. Leo handled my visa, booked my meetings, and even joined as an interpreter. Professional, reliable, and genuinely cares about your experience.',
-    name: 'Marcus Chen',
-    role: 'Tech Entrepreneur, Singapore',
-    rating: 5,
-  },
-  {
-    quote:
-      'We wanted to see the real China, not just tourist spots. Leo designed an itinerary that took us through Chengdu, Lijiang, and Shanghai — tea farms, night markets, local restaurants. It was the trip of a lifetime.',
-    name: 'Elena & Diego Rossi',
-    role: 'Travelers from Italy',
-    rating: 5,
-  },
-]
+const REVIEW_KEYS = ['review1', 'review2', 'review3']
 
 function TestimonialCard({
-  quote,
-  name,
-  role,
+  reviewKey,
   index,
 }: {
-  quote: string
-  name: string
-  role: string
+  reviewKey: string
   index: number
 }) {
+  const { t } = useLanguage()
   const { ref, isVisible } = useScrollReveal(0.1)
 
   return (
@@ -52,17 +28,18 @@ function TestimonialCard({
         ))}
       </div>
       <p className="text-gray-600 leading-relaxed text-sm mb-6">
-        &ldquo;{quote}&rdquo;
+        &ldquo;{t(`testimonials.${reviewKey}.text`)}&rdquo;
       </p>
       <div>
-        <p className="text-sm font-semibold text-gray-900">{name}</p>
-        <p className="text-xs text-gray-400 mt-1">{role}</p>
+        <p className="text-sm font-semibold text-gray-900">{t(`testimonials.${reviewKey}.author`)}</p>
+        <p className="text-xs text-gray-400 mt-1">{t(`testimonials.${reviewKey}.location`)}</p>
       </div>
     </div>
   )
 }
 
 export default function Testimonials() {
+  const { t } = useLanguage()
   const { ref, isVisible } = useScrollReveal(0.05)
 
   return (
@@ -75,20 +52,20 @@ export default function Testimonials() {
           }`}
         >
           <p className="text-sm font-medium tracking-widest uppercase text-blue-600 mb-4">
-            Traveler Stories
+            {t('testimonials.badge')}
           </p>
           <h2 className="text-4xl sm:text-5xl font-bold tracking-tight text-gray-900 mb-4">
-            Don't take my word for it
+            {t('testimonials.title')}
+            <span className="text-blue-600">{t('testimonials.titleHighlight')}</span>
           </h2>
           <p className="max-w-lg mx-auto text-gray-500 text-base">
-            Real experiences from people who trusted me with their China
-            adventure.
+            {t('testimonials.description')}
           </p>
         </div>
 
         <div className="grid md:grid-cols-3 gap-6">
-          {TESTIMONIALS.map((t, i) => (
-            <TestimonialCard key={t.name} {...t} index={i} />
+          {REVIEW_KEYS.map((key, i) => (
+            <TestimonialCard key={key} reviewKey={key} index={i} />
           ))}
         </div>
       </div>

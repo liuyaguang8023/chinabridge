@@ -1,0 +1,112 @@
+{
+  "nav": {
+    "services": "服务",
+    "howItWorks": "工作流程",
+    "about": "关于我",
+    "testimonials": "客户评价",
+    "getStarted": "开始咨询"
+  },
+  "hero": {
+    "title": "自信探索",
+    "titleHighlight": "中国",
+    "subtitle": "一对一付费咨询，为您的中国之行保驾护航。签证策略、聪明预订、地道美食、应急备份——专业建议，无中介加价。",
+    "primaryCTA": "预约咨询",
+    "secondaryCTA": "查看服务"
+  },
+  "services": {
+    "badge": "付费咨询",
+    "title": "专业帮助，",
+    "titleHighlight": "随时待命",
+    "description": "一对一付费咨询。无模板、无自动回复——只有真正懂中国的人给您实用建议。",
+    "visa": {
+      "title": "签证与材料",
+      "desc": "根据您的情况选择正确签证类型。完整材料清单、邀请函支持、使馆提交指导——不走弯路。"
+    },
+    "stay": {
+      "title": "住宿与出行，避坑指南",
+      "desc": "酒店陷阱、高价车票、虚假评价——我帮您聪明预订。高铁、国内航班、本地住宿，真实价值认证。"
+    },
+    "itinerary": {
+      "title": "个性化行程",
+      "desc": "北京 · 上海 · 西安 · 成都 · 小众秘境。根据您的兴趣定制路线——不是别人的打卡清单。"
+    },
+    "food": {
+      "title": "像当地人一样吃",
+      "desc": "跳过游客菜单。我带您去真正的宝藏：街头小吃摊、家庭餐馆、只有本地人知道的季节美食。"
+    },
+    "emergency": {
+      "title": "应急备份",
+      "desc": "支付失败、医疗需求、证件丢失、预订问题——有本地联系人随时介入，遇事不慌。"
+    }
+  },
+  "howItWorks": {
+    "badge": "工作流程",
+    "title": "简单、",
+    "titleHighlight": "透明的流程",
+    "description": "无订阅。无隐藏费用。只为您需要专业建议付费。",
+    "step1": {
+      "title": "预约咨询",
+      "desc": "告诉我您要去哪里、需要什么、担心什么。我会评估您的情况并给出合理报价。"
+    },
+    "step2": {
+      "title": "获取定制方案",
+      "desc": "我会交付个性化策略——签证路线图、预订建议、美食推荐和紧急联系方式。"
+    },
+    "step3": {
+      "title": "出行有保障",
+      "desc": "有备而来。整个行程中我保持可联系，实时帮助——支付问题、路线指引、医疗需求。"
+    }
+  },
+  "about": {
+    "badge": "关于我",
+    "title": "为什么信任我为您的",
+    "titleHighlight": "中国之行把关？",
+    "description": "我在中国生活多年，深谙中国的复杂性——从签证大厅到隐秘夜市。我创建这项服务，因为我看到太多旅行者被不在乎的中介多收费、误导或滞留。",
+    "highlight1": "在中国出生和成长",
+    "highlight2": "英语和普通话流利",
+    "highlight3": "已帮助 200+ 旅行者",
+    "highlight4": "可通过微信和 WhatsApp 联系",
+    "promise": "我的承诺：您永远不会收到通用行程。每一条推荐都是个性化的、经过验证的，来自真正生活在这里的人。"
+  },
+  "testimonials": {
+    "badge": "客户评价",
+    "title": "客户",
+    "titleHighlight": "怎么说",
+    "description": "使用过我咨询服务的旅行者的真实反馈。",
+    "review1": {
+      "text": "光签证指导就帮我节省了几周的困惑。Yaguang 确切知道我需要哪些文件以及为什么。强烈推荐。",
+      "author": "Sarah M.",
+      "location": "英国伦敦"
+    },
+    "review2": {
+      "text": "美食推荐令人难以置信。我吃到了自己永远找不到的地方。整个旅行中最棒的餐食。",
+      "author": "James R.",
+      "location": "澳大利亚悉尼"
+    },
+    "review3": {
+      "text": "当我的酒店预订出问题时，Yaguang 在一小时内帮我重新预订。有本地备份让一切不同。",
+      "author": "Priya K.",
+      "location": "印度孟买"
+    }
+  },
+  "cta": {
+    "title": "预约",
+    "titleHighlight": "咨询",
+    "description": "告诉我您的行程和需求。我会在 24 小时内回复您方案和价格。",
+    "button": "给我发邮件",
+    "or": "或通过",
+    "whatsapp": "微信 / WhatsApp 联系"
+  },
+  "footer": {
+    "description": "为您中国之行提供付费咨询。专业建议，无中介加价。",
+    "services": "服务",
+    "company": "公司",
+    "legal": "法律",
+    "about": "关于",
+    "testimonials": "客户评价",
+    "contact": "联系",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "copyright": "ChinaBridge。保留所有权利。"
+  }
+}

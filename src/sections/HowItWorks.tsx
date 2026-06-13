@@ -1,43 +1,29 @@
 import { useScrollReveal } from '@/hooks/useScrollReveal'
 import { CalendarCheck, FileCheck, Headphones } from 'lucide-react'
+import { useLanguage } from '@/i18n/LanguageContext'
 
-const STEPS = [
-  {
-    number: '01',
-    icon: CalendarCheck,
-    title: 'Book a consultation',
-    desc: 'Tell me where you\'re going, what you need, and what worries you. I\'ll assess your situation and quote a fair price.',
-  },
-  {
-    number: '02',
-    icon: FileCheck,
-    title: 'Get your custom plan',
-    desc: 'I deliver a personalized strategy — visa roadmap, booking recommendations, food picks, and emergency contacts.',
-  },
-  {
-    number: '03',
-    icon: Headphones,
-    title: 'Travel with backup',
-    desc: 'Land prepared. I stay reachable throughout your trip for real-time help — payment issues, directions, medical needs.',
-  },
-]
+const STEP_KEYS = ['step1', 'step2', 'step3']
+
+const STEP_ICONS = {
+  step1: CalendarCheck,
+  step2: FileCheck,
+  step3: Headphones,
+}
+
+const STEP_NUMBERS = ['01', '02', '03']
 
 function StepCard({
-  number,
-  icon: Icon,
-  title,
-  desc,
+  stepKey,
   index,
   isLast,
 }: {
-  number: string
-  icon: React.ComponentType<{ className?: string }>
-  title: string
-  desc: string
+  stepKey: string
   index: number
   isLast: boolean
 }) {
+  const { t } = useLanguage()
   const { ref, isVisible } = useScrollReveal(0.15)
+  const Icon = STEP_ICONS[stepKey as keyof typeof STEP_ICONS]
 
   return (
     <div
@@ -57,15 +43,16 @@ function StepCard({
       </div>
 
       <span className="text-xs font-bold tracking-widest text-blue-600/40 mb-3">
-        {number}
+        {STEP_NUMBERS[index]}
       </span>
-      <h3 className="text-xl font-semibold text-gray-900 mb-2">{title}</h3>
-      <p className="text-sm text-gray-500 leading-relaxed max-w-xs">{desc}</p>
+      <h3 className="text-xl font-semibold text-gray-900 mb-2">{t(`howItWorks.${stepKey}.title`)}</h3>
+      <p className="text-sm text-gray-500 leading-relaxed max-w-xs">{t(`howItWorks.${stepKey}.desc`)}</p>
     </div>
   )
 }
 
 export default function HowItWorks() {
+  const { t } = useLanguage()
   const { ref, isVisible } = useScrollReveal(0.05)
 
   return (
@@ -78,24 +65,24 @@ export default function HowItWorks() {
           }`}
         >
           <p className="text-sm font-medium tracking-widest uppercase text-blue-600 mb-4">
-            How It Works
+            {t('howItWorks.badge')}
           </p>
           <h2 className="text-4xl sm:text-5xl font-bold tracking-tight text-gray-900 mb-4">
-            Simple,{' '}
-            <span className="text-blue-600">transparent</span> process
+            {t('howItWorks.title')}{' '}
+            <span className="text-blue-600">{t('howItWorks.titleHighlight')}</span>
           </h2>
           <p className="max-w-lg mx-auto text-gray-500 text-base">
-            No subscriptions. No hidden fees. You pay for the expertise you need.
+            {t('howItWorks.description')}
           </p>
         </div>
 
         <div className="grid sm:grid-cols-3 gap-8 lg:gap-12">
-          {STEPS.map((s, i) => (
+          {STEP_KEYS.map((key, i) => (
             <StepCard
-              key={s.number}
-              {...s}
+              key={key}
+              stepKey={key}
               index={i}
-              isLast={i === STEPS.length - 1}
+              isLast={i === STEP_KEYS.length - 1}
             />
           ))}
         </div>

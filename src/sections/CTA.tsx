@@ -1,8 +1,10 @@
 import { useScrollReveal } from '@/hooks/useScrollReveal'
 import { Button } from '@/components/ui/button'
 import { ArrowRight, Mail } from 'lucide-react'
+import { useLanguage } from '@/i18n/LanguageContext'
 
 export default function CTA() {
+  const { t } = useLanguage()
   const { ref, isVisible } = useScrollReveal(0.15)
 
   return (
@@ -19,12 +21,11 @@ export default function CTA() {
           }`}
         >
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white mb-6">
-            Book a{' '}
-            <span className="text-blue-200">consultation</span>
+            {t('cta.title')}
+            <span className="text-blue-200">{t('cta.titleHighlight')}</span>
           </h2>
           <p className="text-blue-100/80 text-lg leading-relaxed mb-10 max-w-lg mx-auto">
-            Tell me about your trip and what you need. I'll get back to you with
-            a plan and pricing within 24 hours.
+            {t('cta.description')}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a href="mailto:ygliu8023@gmail.com">
@@ -33,7 +34,7 @@ export default function CTA() {
                 className="rounded-full bg-white hover:bg-gray-50 text-blue-600 text-base px-10 h-14 shadow-xl shadow-blue-700/30"
               >
                 <Mail className="mr-2 h-5 w-5" />
-                Email Me <ArrowRight className="ml-2 h-4 w-4" />
+                {t('cta.button')} <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
             </a>
           </div>
@@ -42,7 +43,7 @@ export default function CTA() {
               X @liuyaguang0324
             </a>
             <span className="text-blue-300/30">|</span>
-            <span>WhatsApp / WeChat</span>
+            <span>{t('cta.whatsapp')}</span>
           </p>
         </div>
       </div>

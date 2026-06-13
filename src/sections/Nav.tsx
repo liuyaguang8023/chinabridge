@@ -1,17 +1,19 @@
 import { useState, useEffect } from 'react'
 import { Button } from '@/components/ui/button'
-import { Menu, X } from 'lucide-react'
+import { Menu, X, Globe } from 'lucide-react'
+import { useLanguage } from '@/i18n/LanguageContext'
 
 const LINKS = [
-  { label: 'Services', href: '#services' },
-  { label: 'How It Works', href: '#how-it-works' },
-  { label: 'About', href: '#about' },
-  { label: 'Stories', href: '#testimonials' },
+  { key: 'services', href: '#services' },
+  { key: 'howItWorks', href: '#how-it-works' },
+  { key: 'about', href: '#about' },
+  { key: 'testimonials', href: '#testimonials' },
 ]
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
+  const { language, toggleLanguage, t } = useLanguage()
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20)
@@ -33,19 +35,29 @@ export default function Nav() {
         </a>
 
         {/* Desktop links */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-6">
           {LINKS.map((l) => (
             <a
               key={l.href}
               href={l.href}
               className="text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors"
             >
-              {l.label}
+              {t(`nav.${l.key}`)}
             </a>
           ))}
+          
+          {/* Language Switcher */}
+          <button
+            onClick={toggleLanguage}
+            className="flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium text-gray-600 hover:text-gray-900 border border-gray-200 rounded-full hover:border-gray-300 transition-all"
+          >
+            <Globe className="h-3.5 w-3.5" />
+            {language === 'en' ? '中文' : 'EN'}
+          </button>
+
           <a href="#cta">
             <Button size="sm" className="rounded-full bg-blue-600 hover:bg-blue-700 text-white">
-              Get Started
+              {t('nav.getStarted')}
             </Button>
           </a>
         </div>
@@ -70,12 +82,25 @@ export default function Nav() {
               onClick={() => setMobileOpen(false)}
               className="block py-3 text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors"
             >
-              {l.label}
+              {t(`nav.${l.key}`)}
             </a>
           ))}
+          
+          {/* Mobile Language Switcher */}
+          <button
+            onClick={() => {
+              toggleLanguage()
+              setMobileOpen(false)
+            }}
+            className="flex items-center gap-2 py-3 text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors"
+          >
+            <Globe className="h-4 w-4" />
+            {language === 'en' ? '切换到中文' : 'Switch to English'}
+          </button>
+
           <a href="#cta" onClick={() => setMobileOpen(false)}>
             <Button className="mt-3 w-full rounded-full bg-blue-600 hover:bg-blue-700 text-white">
-              Get Started
+              {t('nav.getStarted')}
             </Button>
           </a>
         </div>
